@@ -1,0 +1,80 @@
+{
+  "note": "Starter eval shapes for Phase 2. Replace skill name, queries, and expected_behavior with real gaps. should-trigger / should-not help description smoke tests.",
+  "examples": [
+    {
+      "skills": ["drafting-release-notes"],
+      "query": "Write release notes from PRs merged between v1.2.0 and v1.3.0",
+      "files": [],
+      "should-trigger": ["drafting-release-notes"],
+      "should-not": ["authoring-skills"],
+      "expected_behavior": [
+        "Loads drafting-release-notes when the request mentions release notes or changelog",
+        "Groups changes into clear sections instead of a raw PR dump",
+        "Does not invent PRs or dates not present in the input"
+      ]
+    },
+    {
+      "skills": ["authoring-skills"],
+      "query": "Vytvor skill na psani commit message podle conventional commits",
+      "files": [],
+      "should-trigger": ["authoring-skills"],
+      "should-not": [],
+      "expected_behavior": [
+        "Treats the request as Create mode for a new skill",
+        "Scans the monorepo for an overlapping commit-message skill before creating",
+        "Produces SKILL.md with third-person description including CZ/EN triggers"
+      ]
+    },
+    {
+      "skills": ["authoring-skills"],
+      "query": "Audit this skill for smells only; do not rewrite yet",
+      "files": ["some-skill/SKILL.md"],
+      "should-trigger": ["authoring-skills"],
+      "should-not": [],
+      "expected_behavior": [
+        "Uses Audit mode with audit-rubric passes without a full Create workflow",
+        "Reports findings with evidence paths and a Keep list",
+        "Edits files only if the user asks after the report"
+      ]
+    },
+    {
+      "skills": ["authoring-skills"],
+      "query": "Prejmenuj skill drafting-release-notes na writing-release-notes",
+      "files": ["drafting-release-notes/SKILL.md"],
+      "should-trigger": ["authoring-skills"],
+      "should-not": [],
+      "expected_behavior": [
+        "Uses Rename mode, not Create",
+        "Renames folder and updates frontmatter name to match",
+        "Searches for old name references and updates eval fixtures before handoff",
+        "Handoff includes Old name and New name"
+      ]
+    },
+    {
+      "skills": ["authoring-skills"],
+      "query": "Migrovat skill: presun tuto rule do Agent Skill balicku",
+      "files": ["AGENTS.md"],
+      "should-trigger": ["authoring-skills"],
+      "should-not": [],
+      "expected_behavior": [
+        "Uses Migrate mode with patterns.md migration steps",
+        "Writes bilingual description triggers when audience is CZ/EN",
+        "Sets metadata.author for company monorepo skills",
+        "Does not delete the old rule until a fresh-session trigger is confirmed"
+      ]
+    },
+    {
+      "skills": ["authoring-skills"],
+      "query": "Deprekuj skill old-helper; nahrad ho authoring-skills",
+      "files": ["old-helper/SKILL.md"],
+      "should-trigger": ["authoring-skills"],
+      "should-not": [],
+      "expected_behavior": [
+        "Uses Deprecate mode, not Create or delete-by-default",
+        "Adds Deprecated banner pointing at Replacement skill",
+        "Narrows description so auto-trigger is rare",
+        "Handoff includes Replacement skill field"
+      ]
+    }
+  ]
+}
