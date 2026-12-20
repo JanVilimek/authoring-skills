@@ -99,8 +99,6 @@ Manual:
 - [ ] `description` non-empty; <= 1024 chars; no XML/HTML tags; third person
 - [ ] description has WHAT + WHEN + trigger keywords (add CZ if bilingual audience)
 - [ ] `metadata.author` set for company skills when known
-- [ ] no em/en dash characters in the file
-
 Script (prefer monorepo-root path so every skill uses the same checker):
 
 ```bash

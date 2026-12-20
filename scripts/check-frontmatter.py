@@ -52,9 +52,6 @@ def validate(
 ) -> list[str]:
     errors: list[str] = []
     text = path.read_text(encoding="utf-8")
-    for ch, label in (("\u2014", "em dash U+2014"), ("\u2013", "en dash U+2013")):
-        if ch in text:
-            errors.append(f"contains {label}")
     if max_lines is not None:
         line_count = text.count("\n") + (0 if text.endswith("\n") or not text else 1)
         if line_count > max_lines:

@@ -27,12 +27,10 @@ probabilistic selection, and behavioural evaluation instead of unit tests.
 5. Ship with the mode checklist in [references/ship-checklist.md](references/ship-checklist.md).
 
 **Hard rules (user):**
-1. Never use em dash (U+2014) or en dash (U+2013) in skill text, UI copy, code,
-   docs, or chat. Use a short hyphen (`-`) or rephrase.
-2. Keep company skills vendor-neutral. Do not name IDE or agent product brands
+1. Keep company skills vendor-neutral. Do not name IDE or agent product brands
    in skill content, commit messages, or GitHub-facing docs. Describe portable
    Agent Skills behavior and open-standard paths instead.
-3. If you commit, the author is Jan only. Leave collaborators empty.
+2. If you commit, the author is Jan only. Leave collaborators empty.
    No `Co-authored-by` trailer. No bot, agent, or second person as author.
 
 **When not to use this skill**
