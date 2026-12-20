@@ -109,7 +109,7 @@ Use when the user has standing rules or named prompts that should become a skill
    keywords; bilingual if the audience is CZ/EN).
 4. Move procedure into SKILL.md; put long reference material in `references/`.
 5. Add negative boundary if another skill is nearby (`Not for ...`).
-6. Set `metadata.author: vilimek.j@22hlav.cz` for company monorepo skills.
+6. Do not set `metadata.author`. Leave author and collaborator empty.
 7. Do not delete the old rule until the user confirms the skill triggers in a fresh session.
 
 ## Cross-linking related skills

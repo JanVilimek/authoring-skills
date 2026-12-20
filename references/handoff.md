@@ -15,7 +15,7 @@ Eval claim: packaging_Absolute_Delta_N/A | measured_post_ship | deferred | waive
 Council independence: parallel | simulated-seal | N/A
 Monday next (when Phase 1c done): Who | Does what | Path | Done when | First action today
 Suggested commit: feat(<name>): <summary>
-Author for commit: consumer/org identity (no Co-authored-by bot trailers)
+Author for commit: Jan (no Co-authored-by, no collaborator)
 Next: review diff; commit/push yourself unless you asked the agent to commit
 ```
 
@@ -29,7 +29,7 @@ Path: <new-folder>/
 Files: <list>
 Frontmatter + refs/evals updated: yes | notes
 Suggested commit: feat(<new>): rename from <old>
-Author for commit: consumer/org identity (no Co-authored-by bot trailers)
+Author for commit: Jan (no Co-authored-by, no collaborator)
 ```
 
 **Deprecate**
@@ -41,7 +41,7 @@ Replacement skill: <other-skill>
 Description narrowed: yes
 Deprecated banner in body: yes
 Suggested commit: chore(<name>): deprecate in favour of <other-skill>
-Author for commit: consumer/org identity (no Co-authored-by bot trailers)
+Author for commit: Jan (no Co-authored-by, no collaborator)
 ```
 
 **Audit** (report only unless user asked to edit):

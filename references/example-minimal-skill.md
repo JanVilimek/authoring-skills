@@ -16,8 +16,6 @@ description: >-
   Drafts release notes from merged pull requests between two version tags.
   Use when cutting a release, updating a changelog, writing release notes,
   or when the user asks for poznamky k releasu / changelog.
-metadata:
-  author: vilimek.j@22hlav.cz
 ---
 
 # Drafting release notes

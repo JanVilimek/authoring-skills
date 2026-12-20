@@ -9,14 +9,9 @@ description: >-
   running another skill's domain task. Not for authoring a skill whose purpose is a
   prohibited or harmful workflow (see Security). Solo skill oponentura stays here;
   multi-member rada uses sibling deliberating-in-council if that folder exists.
-metadata:
-  author: vilimek.j@22hlav.cz
 ---
 
 # Authoring Skills
-
-**Author (package credit):** Jan Vilímek / `vilimek.j@22hlav.cz`. Public skill
-authorship credit only - not a git identity requirement for consumers.
 
 Treat every skill as a **software artefact**: versioned files, clear interface
 (`name` + `description`), implementation (body + optional scripts/references),
@@ -37,9 +32,8 @@ probabilistic selection, and behavioural evaluation instead of unit tests.
 2. Keep company skills vendor-neutral. Do not name IDE or agent product brands
    in skill content, commit messages, or GitHub-facing docs. Describe portable
    Agent Skills behavior and open-standard paths instead.
-3. Package credit lives in frontmatter `metadata.author` and README.
-   Consumer commits use the consumer's own git identity. Do not invent
-   `Co-authored-by` bot/agent trailers. Stage/commit only when the user asks.
+3. If you commit, the author is Jan only. Leave collaborators empty.
+   No `Co-authored-by` trailer. No bot, agent, or second person as author.
 
 **When not to use this skill**
 - User only edits domain facts inside an existing skill and does not want
@@ -348,7 +342,6 @@ python authoring-skills/scripts/check-frontmatter.py --max-lines 500 path/to/SKI
 ```
 
 From inside this skill folder: `python scripts/check-frontmatter.py path/to/SKILL.md`.
-Optional author gate: `--require-author` (expects `metadata.author`).
 Optional body budget: `--max-lines 500`.
 
 ## Phase 5: Ship checklist (run before handoff)

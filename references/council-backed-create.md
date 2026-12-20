@@ -163,7 +163,7 @@ without non-N/A `harm_cells` / matching Safety cells, or Safety `none` with
 filler-only N/A_why) triggers re-run Chair or soft-fail before Phase 2.
 
 **Packaging Absolute Δ N/A (authoring path):** do **not** edit target or sibling
-`Claim / Status` lines, and do **not** rewrite `MEASUREMENT.md`, on a
+`Claim / Status` lines, and do **not** invent a measurement file, on a
 packaging-only design ship. Measured lift needs Measurement-only (or a quoted
 user waiver). A soft-fail packaging ship must obey this even when the council
 sibling is absent.

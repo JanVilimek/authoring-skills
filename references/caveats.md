@@ -100,8 +100,7 @@ shared company skill.
 
 **Symptom:** pressure to commit as bot or with co-author trailers.
 
-**Do:** refuse bot authorship. Stage changes; use `vilimek.j@22hlav.cz` only if
-the user asked for a commit. See storage authorship section.
+**Do:** author is Jan only. No bot, no co-author, no collaborator.
 
 ## Secrets accidentally added
 

@@ -1,12 +1,11 @@
 # authoring-skills
 
-A skill that writes other skills - without turning every urge into a bloated
+A skill that writes other skills, without turning every urge into a bloated
 `SKILL.md`.
 
-Most public Agent Skills do almost nothing on hard software tasks. Some hurt.
-This package treats a skill as a **software artefact**: clear interface, thin
-body, evals before prose, smell checks before ship. Create, Improve, Audit,
-Migrate, Rename, Deprecate, Quick fix - one mode at a time.
+This package treats a skill as a software artefact: a clear interface, a thin
+body, evals before prose, and a smell check before ship. Create, Improve,
+Audit, Migrate, Rename, Deprecate, Quick fix. One mode at a time.
 
 Use it when you are building or fixing a reusable skill package. Skip it for
 theory essays, for running someone else's skill, or for packaging a harmful
@@ -14,7 +13,7 @@ workflow.
 
 ## Install
 
-Drop this folder into your Agent Skills directory. Folder name must match
+Drop this folder into your Agent Skills directory. The folder name must match
 `authoring-skills`. Open `SKILL.md` and pick a mode.
 
 Optional frontmatter check:
@@ -28,13 +27,13 @@ python scripts/check-frontmatter.py --max-lines 500 path/to/SKILL.md
 
 | Say this | Mode |
 |----------|------|
-| "Create a skill for …" / "vytvoř skill" | **Create** (Phase 0→6; Phase 1c council when high fragility) |
-| "Improve this skill" / "uprav skill" | **Improve** |
-| "Audit this skill" / solo oponentura | **Audit** |
+| "Create a skill for …" | **Create** |
+| "Improve this skill" | **Improve** |
+| "Audit this skill" | **Audit** |
 | "Migrate this rule into a skill" | **Migrate** |
-| Typo / one-line description fix | **Quick fix** |
+| Typo or one-line description fix | **Quick fix** |
 | Rename or soft-retire | **Rename** / **Deprecate** |
-| Multi-member rada on contested design | Sibling `deliberating-in-council` if present (not required) |
+| Multi-member review of a contested design | Sibling `deliberating-in-council` if present |
 
 ## Recipes
 
@@ -49,7 +48,7 @@ Baseline without a skill fails on merged cells. Keep SKILL.md under 500 lines.
 
 ```text
 Improve the description on skills/foo so it stops stealing bar tasks.
-Keep WHAT + WHEN + Not for. Prefer ~250-400 characters.
+Keep WHAT + WHEN + Not for.
 ```
 
 **Solo quality pass**
@@ -59,32 +58,12 @@ Audit skills/foo for skill smells and progressive disclosure.
 Keep-list first. Edit only if I ask.
 ```
 
-**High-fragility Create (design before body growth)**
-
-```text
-Best technical design for a skill that does X.
-Run Phase 1c (council-backed) before writing a large SKILL.md.
-```
-
 ## What you get
 
-A portable skill folder: `SKILL.md`, optional `references/`, `scripts/`,
-`assets/`. Mode-scoped checklists. Smell vocabulary. Eval-first loop. Harmful
-purpose refuse on the hot path. Template-vs-task smoke when you ship copy-paste
-workflows.
-
-## Honesty note
-
-Skill smells and progressive disclosure come from open Agent Skills practice
-and published benches (see `references/research-findings.md`). This package
-does not invent the genre. It packages the fail-closed authoring loop:
-minimum instructions, disclosure budgets, and no fake "public-ready" claim
-without a paired Absolute Δ.
-
-Optional sibling tips (soft-fail if absent): `deliberating-in-council` for
-multi-member design councils; `multi-source-web-analysis` for open-web
-evidence packs. Neither is required to run this skill.
+A portable skill folder: `SKILL.md`, optional `references/`, `scripts/`, and
+`assets/`. Mode checklists. Smell vocabulary. Eval-first loop. Harmful purpose
+refuse on the hot path.
 
 ## License
 
-MIT. Author: Jan Vilímek.
+MIT.

@@ -11,7 +11,7 @@ Create list on Audit, Quick fix, Rename, or Deprecate.
 - [ ] Frontmatter validate if SKILL.md changed (script or manual)
 - [ ] No vendor product names in edited text
 - [ ] No secrets in skill files
-- [ ] Authorship: consumer/org git identity by default; no Co-authored-by bot trailers; upstream credit ≠ consumer identity
+- [ ] If committing: author Jan only; no Co-authored-by; no collaborator
 ```
 
 **Audit only**

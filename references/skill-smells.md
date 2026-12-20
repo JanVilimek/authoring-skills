@@ -16,7 +16,6 @@ actionable fixes. Scan new or edited skills before handoff.
 2. Run frontmatter validate when available (from monorepo root):
    `python authoring-skills/scripts/check-frontmatter.py path/to/SKILL.md`
    From inside a skill that ships the script: `python scripts/check-frontmatter.py path/to/SKILL.md`
-   Optional: `--require-author` to require `metadata.author`.
 3. Mark each smell that applies.
 4. Fix high-severity items before shipping.
 5. Re-smoke in a fresh session.
@@ -69,7 +68,6 @@ structure without rigid command series for adaptive tasks.
 - Host-only frontmatter on a portable company skill without an explicit ask
 - Inconsistent terminology across body and refs
 - Deeply nested `see also` chains across reference files
-- Missing company `metadata.author` when shipping to the monorepo
 
 ## Quick severity guide
 

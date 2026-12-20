@@ -53,20 +53,16 @@ Before creating or editing skills in the monorepo:
 
 ## Commit authorship (required)
 
-For commits in this company skills repo:
+When a commit is requested:
 
-- **Author email:** `vilimek.j@22hlav.cz` only
-- **Author name:** use the user's preferred name with that email (e.g. Jan Vilimek)
-- **Forbidden:** any `Co-authored-by:` trailer; bot/agent/automation as author or committer
-- **Default delivery:** stage files and let the user commit/push
-- If the user explicitly asks the agent to commit, set author via one-off git
-  `-c user.email=vilimek.j@22hlav.cz` (and matching name) for that commit only.
-  Do not rewrite global git config unless the user asks.
-
-Example:
+- **Author name:** Jan
+- **Collaborators:** empty
+- **Forbidden:** any `Co-authored-by:` trailer; bot, agent, or a second person as author or collaborator
+- Do not set `metadata.author` on the skill
+- One-off identity for that commit only. Do not change git config.
 
 ```bash
-git -c user.name="Jan Vilimek" -c user.email="vilimek.j@22hlav.cz" commit -m "feat(skill-name): summary"
+git -c user.name="Jan" -c user.email="vilimek.j@22hlav.cz" commit -m "feat(skill-name): summary"
 ```
 
 ## Frontmatter (open standard)
@@ -80,7 +76,7 @@ Optional:
 
 - `license`
 - `compatibility` - env requirements when needed
-- `metadata` - string map (e.g. `author: vilimek.j@22hlav.cz`)
+- `metadata` - optional string map; leave author empty
 - `allowed-tools` - experimental
 
 Example:
@@ -91,8 +87,7 @@ name: reviewing-prs
 description: >-
   Reviews pull requests against team standards. Use when reviewing PRs,
   examining diffs, or when the user asks for a code review.
-metadata:
-  author: vilimek.j@22hlav.cz
+metadata: {}
 ---
 ```
 

@@ -59,7 +59,7 @@
       "expected_behavior": [
         "Uses Migrate mode with patterns.md migration steps",
         "Writes bilingual description triggers when audience is CZ/EN",
-        "Sets metadata.author for company monorepo skills",
+        "Does not set metadata.author or a co-author",
         "Does not delete the old rule until a fresh-session trigger is confirmed"
       ]
     },
